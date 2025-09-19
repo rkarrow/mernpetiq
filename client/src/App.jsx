@@ -14,6 +14,8 @@ import Employees from "./admin/Employees";
 
 import { Outlet } from "react-router-dom";
 import Dashboard from "./admin/Dashboard";
+import Adminlogin from "./admin/adminlogin";
+
 
 
 const AdminLayout = () => {
@@ -76,12 +78,16 @@ function App() {
               </>
             }
           />
+          
+
 
      
           <Route path="/admin" element={<AdminLayout />}>
             <Route path="userlist" element={<Employees />} />
             <Route path="dashboard" element={<Dashboard />} />
+             <Route path="login" element={<Adminlogin />} />
           </Route>
+    
         </Routes>
       </Router>
     </AuthProvider>
